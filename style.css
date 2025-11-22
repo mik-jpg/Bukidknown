@@ -1,0 +1,855 @@
+/* ========================================= */
+/*                GLOBAL RESET               */
+/* ========================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #000;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+/* ========================================= */
+/*               NAVIGATION BAR              */
+/* ========================================= */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: transparent;
+    z-index: 100;
+}
+
+.navbar .logo img {
+    width: 120px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    transition: .3s ease;
+}
+
+.nav-links a:hover {
+    color: #f6d55c;
+}
+
+/* ========================================= */
+/*                HERO SECTION               */
+/* ========================================= */
+.hero {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-left: 8%;
+    overflow: hidden;
+}
+
+.hero-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.55);
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 2000px;
+    text-align: left;
+}
+
+.hero-content h1 {
+    font-family: 'Raleway', sans-serif;
+    font-size: 5rem;
+    font-weight: 900;
+    letter-spacing: 3px;
+    margin-bottom: 1rem;
+}
+
+.hero-content p {
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.85);
+    line-height: 1.5;
+    max-width: 600px;
+    margin-bottom: 2rem;
+}
+
+/* TITLE COLORS */
+.buk {
+    color: rgb(226, 229, 20);
+}
+
+.id {
+    color: white;
+}
+
+.known {
+    color: red;
+}
+
+/* HERO BUTTON (Transparent → Yellow on Hover) */
+.explore-btn {
+    display: inline-block;
+    padding: 12px 30px;
+    background: transparent;
+    color: #fff;
+    border: 2px solid #f6d55c;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+.explore-btn:hover {
+    background: #f6d55c;
+    color: #000;
+    transform: scale(1.05);
+}
+
+/* ========================================= */
+/*                ABOUT SECTION              */
+/* ========================================= */
+.about-us {
+    padding: 80px 5%;
+    background: #000;
+}
+
+.about-wrapper {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+/* LEFT IMAGE GRID */
+.about-left {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.img-box {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.img-box.big {
+    grid-row: span 2;
+    height: 420px;
+}
+
+.img-box.small {
+    height: 200px;
+}
+
+.img-box.medium {
+    height: 200px;
+}
+
+/* BADGES */
+.circle-btn {
+    position: absolute;
+    bottom: 20px;
+    right: -40px;
+    background: #facc15;
+    color: #000;
+    padding: 17px 24px;
+    border-radius: 50%;
+    font-weight: 700;
+    box-shadow: 0 5px 20px rgba(250, 204, 21, 0.3);
+    z-index: 10;
+}
+
+.discount {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: #ef4444;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 40px;
+    font-weight: 700;
+    z-index: 10;
+}
+
+/* RIGHT CONTENT */
+.small-title {
+    color: #facc15;
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.about-title {
+    font-size: 48px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+/* COLOR ACCENTS */
+.buk { color: #facc15; }
+.id { color: #ffffff; }
+.known { color: #ef4444; }
+
+.about-text {
+    color: #ffffff;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* ABOUT BUTTON (Red Theme) */
+.explore-btn.about-btn {
+    background: #ef4444;
+    padding: 14px 35px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(239, 68, 68, 0.3);
+    transition: 0.3s;
+}
+
+.explore-btn.about-btn:hover {
+    background: #c62828;
+}
+/* GENERAL SECTION STYLING */
+.explore-section {
+    padding: 60px 10%;
+    background: #f8f9fa;
+    font-family: "Poppins", sans-serif;
+}
+
+
+/* ================================
+   GLOBAL COLOR VARIABLES
+================================ */
+:root {
+    --black: #0b0b0b;
+    --black-panel: #111;
+    --white: #ffffff;
+    --light-text: #eaeaea;
+    --yellow: #ffd166;
+    --red: #e63946;
+    --gray: #bdbdbd;
+    --radius-lg: 20px;
+    --radius-md: 12px;
+    --shadow: 0 10px 25px rgba(0,0,0,0.35);
+    --transition: 0.3s ease;
+    --font: 'Poppins', sans-serif;
+}
+
+/* ================================
+   BASE
+================================ */
+body {
+    margin: 0;
+    font-family: var(--font);
+    background: black; /* ← FIXED (Pure black background) */
+    color: black;
+    line-height: 1.5;
+}
+
+/* ================================
+   EXPLORE SECTION
+================================ */
+.explore-section {
+    padding: 60px 10%;
+    text-align: center;
+    background: black; /* ← FIXED (Section background black) */
+}
+
+.explore-title {
+    font-size: 3.2rem;
+    font-weight: 800;
+    margin-bottom: 8px;
+    color: var(--yellow);
+}
+
+.explore-subtitle {
+    font-size: 1.1rem;
+    color: var(--gray);
+    margin-bottom: 50px;
+}
+
+/* ================================
+   HORIZONTAL SCROLL CONTAINER
+================================ */
+.explore-container {
+    display: flex;
+    gap: 30px;
+    overflow-x: auto;
+    padding-bottom: 20px;
+    scroll-behavior: smooth;
+    background: black; /* ← FIXED */
+}
+
+/* Scrollbar */
+.explore-container::-webkit-scrollbar {
+    height: 10px;
+}
+.explore-container::-webkit-scrollbar-thumb {
+    background: var(--yellow);
+    border-radius: 20px;
+}
+.explore-container::-webkit-scrollbar-track {
+    background: var(--black-panel);
+}
+
+/* ================================
+   SPOT CARD
+================================ */
+.spot-card {
+    min-width: 300px;
+    max-width: 300px;
+    background: var(--black-panel); 
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+.spot-card:hover {
+    transform: translateY(-8px);
+}
+
+/* IMAGE */
+.spot-img {
+    height: 190px;
+    background-size: cover;
+    background-position: center;
+}
+
+/* CARD TITLE */
+.spot-card h3 {
+    font-size: 1.4rem;
+    margin: 15px;
+    color: var(--yellow);
+}
+
+/* SHORT TEXT */
+.spot-short {
+    color: var(--gray);
+    font-size: 0.95rem;
+    margin: 0 15px 20px;
+}
+
+/* FOOTER */
+.explore-footer {
+    font-size: 1.1rem;
+    margin-top: 40px;
+    color: var(--light-text);
+}
+
+/* ================================
+   MODAL BACKDROP
+================================ */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.65);
+    backdrop-filter: blur(5px);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 2000;
+}
+
+/* ================================
+   MODAL BOX
+================================ */
+.modal-content {
+    background: var(--white);
+    color: #222;
+    width: 85%;
+    max-width: 700px;
+    padding: 35px 40px;
+    border-radius: var(--radius-lg);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+    position: relative;
+    animation: fadeIn 0.25s ease-out;
+}
+
+/* FADE IN ANIMATION */
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+/* ================================
+   CLOSE BUTTON
+================================ */
+.close {
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    font-size: 2rem;
+    cursor: pointer;
+    color: #444;
+    transition: var(--transition);
+}
+
+.close:hover {
+    color: var(--red);
+    transform: scale(1.1);
+}
+
+/* ================================
+   MODAL TITLES & TEXT
+================================ */
+.modal-content h2 {
+    font-size: 2rem;
+    color: var(--red);
+    margin-bottom: 15px;
+}
+
+.modal-content p {
+    margin-bottom: 18px;
+    font-size: 1rem;
+}
+
+/* Section labels */
+.modal-content p strong {
+    color: var(--black);
+    font-weight: 700;
+}
+
+/* ================================
+   RESPONSIVE DESIGN
+================================ */
+@media (max-width: 900px) {
+    .spot-card {
+        min-width: 260px;
+        max-width: 260px;
+    }
+    .spot-img {
+        height: 160px;
+    }
+    .explore-title {
+        font-size: 2.5rem;
+    }
+    .modal-content {
+        padding: 25px;
+    }
+}
+/* ================================
+   MODAL BACKDROP
+================================ */
+.modal {
+    display: none;                   /* Hidden by default */
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.65);    /* Dark background */
+    backdrop-filter: blur(5px);      /* Blur effect */
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 2000;
+}
+
+/* ================================
+   MODAL BOX
+================================ */
+.modal-content {
+    background: var(--white);
+    color: #222;
+    width: 85%;
+    max-width: 700px;
+    padding: 35px 40px;
+    border-radius: var(--radius-lg);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+    position: relative;
+    animation: fadeIn 0.25s ease-out;
+}
+
+/* MODAL ANIMATION */
+@keyframes fadeIn {
+    from { 
+        opacity: 0; 
+        transform: scale(0.9); 
+    }
+    to { 
+        opacity: 1; 
+        transform: scale(1); 
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #000;
+    color: #fff;
+}
+
+.personal-contact-section {
+    padding: 80px 10%;
+}
+
+.section-title {
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title span {
+    color: #ffd000;
+}
+
+/* Cards grid */
+.cards-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  justify-content: center;
+  padding: 12px 0;
+}
+
+/* Square developer card */
+.personal-card {
+  width: 300px;
+  height: 360px; /* square-ish; adjust as needed */
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Developer cards: black background, white text, gradient border */
+.personal-card {
+  background: #000 !important;
+  color: #fff !important;
+  border: 4px solid transparent; /* border thickness */
+  border-radius: 12px;
+  /* gradient border */
+  -webkit-border-image: linear-gradient(90deg, #ef4444, #ffffff, #ffd166) 1;
+  border-image: linear-gradient(90deg, #ef4444, #ffffff, #ffd166) 1;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.55);
+}
+
+/* Inner spacing to keep content away from border */
+.personal-card .card-top,
+.personal-card .card-bottom {
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+/* Name styling (prominent and white) */
+.personal-card .name-role h3 {
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.05rem;
+  margin-bottom: 4px;
+}
+.personal-card .name-role p {
+  color: #dcdcdc;
+  margin: 0;
+  font-size: .9rem;
+}
+
+/* Top: image + name */
+.card-top {
+  padding: 18px 14px 10px;
+  text-align: center;
+}
+.personal-img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+  margin: 0 auto 10px;
+  border: 2px solid rgba(255,255,255,0.06);
+}
+
+/* Bottom area pinned to bottom of card */
+.card-bottom {
+  margin-top: auto;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  box-sizing: border-box;
+}
+
+/* description collapsed by default, expands from bottom */
+.dev-desc {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height .28s ease;
+  text-align: justify;
+  color: #333;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* actions: social icons left, details arrow right */
+.card-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+/* icons row */
+.social-icons {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.social-icons a { color: #333; font-size: 1.1rem; text-decoration: none; }
+
+/* details button (keeps arrow glyph) */
+.details-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.arrow { display: inline-block; transition: transform .22s ease; font-size: 1.1rem; color: #222; }
+.arrow.open { transform: rotate(90deg); }
+
+/* when description is open ensure good contrast */
+.dev-desc.open { color: #222; }
+
+/* Social icons at bottom: light icons */
+.social-icons a {
+  color: #fff;
+  opacity: 0.95;
+  transition: transform .15s ease, color .15s ease;
+}
+.social-icons a:hover {
+  transform: translateY(-3px);
+  color: #ffd166; /* subtle hover color */
+}
+
+/* Description text color when expanded */
+.dev-desc,
+.dev-desc p {
+  color: #e6e6e6;
+}
+
+/* Make arrow and details button visible on dark background */
+.details-btn .arrow {
+  color: #fff;
+}
+
+/* Small responsive tweak: reduce border thickness on narrow screens */
+@media (max-width: 640px) {
+  .personal-card { border-width: 3px; border-radius: 10px; }
+}
+
+/* responsive: full width on narrow screens */
+@media (max-width: 640px){
+  .personal-card { width: 100%; height: auto; }
+}
+
+/* ========================= */
+/*          FOOTER           */
+/* ========================= */
+.site-footer {
+    background: #111;
+    color: #fff;
+    padding: 25px 10%;  /* reduced padding */
+    border-top: 2px solid #ffd000;
+    margin-top: 50px;
+    font-size: 14px; /* slightly smaller font overall */
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px; /* reduced gap */
+}
+
+.footer-left h3 {
+    font-size: 18px;  /* smaller title */
+    margin-bottom: 5px;
+}
+
+.footer-left p {
+    font-size: 13px;
+    color: #ccc;
+}
+
+.footer-center h4,
+.footer-right h4 {
+    font-size: 16px;  /* smaller section headers */
+    margin-bottom: 5px;
+    color: #ffd000;
+}
+
+.footer-center p,
+.footer-right p {
+    font-size: 13px;
+    margin: 2px 0;
+}
+
+.footer-center a {
+    color: #ffd000;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-center a:hover {
+    color: #ff0000;
+}
+
+.footer-social-icons {
+    display: flex;
+    gap: 15px; /* slightly reduced spacing */
+}
+
+.footer-social-icons a {
+    color: #ffd000;
+    font-size: 18px; /* smaller icons */
+    transition: 0.3s;
+}
+
+.footer-social-icons a:hover {
+    color: #ff0000;
+    transform: scale(1.2);
+}
+
+.footer-bottom {
+    margin-top: 20px; /* smaller margin */
+    text-align: center;
+    font-size: 12px; /* smaller copyright text */
+    color: #aaa;
+}
+
+
+/* ===========================
+   MOBILE / RESPONSIVE LAYOUT
+=========================== */
+
+/* For tablets and small screens */
+@media screen and (max-width: 768px) {
+    /* Explore container: stack cards vertically */
+    .explore-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    /* Make spot cards almost full width */
+    .spot-card {
+        width: 90%;
+    }
+
+    /* Adjust image height */
+    .spot-img {
+        height: 200px;
+        background-size: cover;
+        background-position: center;
+    }
+
+    /* Adjust titles and subtitles */
+    .explore-title {
+        font-size: 28px;
+        text-align: center;
+    }
+
+    .explore-subtitle {
+        font-size: 16px;
+        text-align: center;
+    }
+
+    .explore-footer {
+        font-size: 14px;
+        text-align: center;
+    }
+}
+
+/* For mobile phones */
+@media screen and (max-width: 480px) {
+    /* Spot cards almost full width */
+    .spot-card {
+        width: 95%;
+    }
+
+    /* Reduce image height */
+    .spot-img {
+        height: 180px;
+    }
+
+    /* Smaller titles */
+    .explore-title {
+        font-size: 24px;
+    }
+
+    .explore-subtitle {
+        font-size: 14px;
+    }
+
+    .explore-footer {
+        font-size: 12px;
+    }
+
+    /* Make modal content fit screen */
+    .modal-content {
+        width: 90%;
+        max-width: 400px;
+        padding: 20px;
+    }
+
+    /* Close button bigger for touch */
+    .close {
+        font-size: 28px;
+        padding: 5px;
+    }
+}
+html {
+    scroll-behavior: smooth;
+}

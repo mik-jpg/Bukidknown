@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services — BUKIDKNOWN</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&family=Raleway:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="logo"><a href="index.html"><img src="images/logo.png" alt="BukidKnown"></a></div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About us</a></li>
+    <li><a href="services.html" class="active">Service</a></li>
+    <li><a href="contact.html">Contact us</a></li>
+  </ul>
+</nav>
+
+<section class="explore-section" id="service">
+  <h2 class="explore-title">EXPLORE BUKIDNON</h2>
+  <p class="explore-subtitle">Pick a destination you love. Let Bukidnon surprise you with its beauty.</p>
+
+  <div class="explore-container">
+    <!-- 1 BUGWAK -->
+    <div class="spot-card" onclick="openModal('bugwak')">
+      <div class="spot-img" style="background-image: url('images/bugwak.jpg');"></div>
+      <h3>Bugwak Falls</h3>
+      <p class="spot-short">A refreshing waterfall surrounded by natural beauty.</p>
+    </div>
+
+    <!-- 2 SABANGAN -->
+    <div class="spot-card" onclick="openModal('sabangan')">
+      <div class="spot-img" style="background-image: url('images/sabanggan.jpg');"></div>
+      <h3>Sabangan River</h3>
+      <p class="spot-short">A peaceful river with cool, clear waters.</p>
+    </div>
+
+    <!-- 3 TWIN FALLS -->
+    <div class="spot-card" onclick="openModal('twinfalls')">
+      <div class="spot-img" style="background-image: url('images/twin-falls.jpg');"></div>
+      <h3>Maramag Twin Falls</h3>
+      <p class="spot-short">A scenic twin cascade in Maramag.</p>
+    </div>
+
+    <!-- 4 BLUE WATER -->
+    <div class="spot-card" onclick="openModal('bluewater')">
+      <div class="spot-img" style="background-image: url('images/bluewater.jpg');"></div>
+      <h3>Blue Water Cave</h3>
+      <p class="spot-short">A stunning cave filled with blue water.</p>
+    </div>
+
+    <!-- 5 PULANGI -->
+    <div class="spot-card" onclick="openModal('pulangi')">
+      <div class="spot-img" style="background-image: url('images/pulangi.avif');"></div>
+      <h3>Pulangi River</h3>
+      <p class="spot-short">Bukidnon’s longest and most powerful river.</p>
+    </div>
+
+    <!-- 6 BALISBISAN -->
+    <div class="spot-card" onclick="openModal('balisbisan')">
+      <div class="spot-img" style="background-image: url('images/balisbisan-falls.jpg');"></div>
+      <h3>Balisbisan Falls</h3>
+      <p class="spot-short">A magical curtain-like waterfall.</p>
+    </div>
+
+    <!-- 7 CHINCHONA -->
+    <div class="spot-card" onclick="openModal('chinchona')">
+      <div class="spot-img" style="background-image: url('images/chinchona.jpg');"></div>
+      <h3>Chinchona Falls</h3>
+      <p class="spot-short">A peaceful forest waterfall.</p>
+    </div>
+
+    <!-- 8 MANUPALI -->
+    <div class="spot-card" onclick="openModal('manupali')">
+      <div class="spot-img" style="background-image: url('images/manupali.jpg');"></div>
+      <h3>Manupali River</h3>
+      <p class="spot-short">A scenic river between mountain ranges.</p>
+    </div>
+
+    <!-- 9 MASIKLAPAN -->
+    <div class="spot-card" onclick="openModal('masiklapan')">
+      <div class="spot-img" style="background-image: url('images/masiklapan.jpg');"></div>
+      <h3>Masiklapan River</h3>
+      <p class="spot-short">A pristine, untouched river with hidden waterfalls.</p>
+    </div>
+
+    <!-- CEDAR -->
+    <div class="spot-card" onclick="openModal('cedar')">
+      <div class="spot-img" style="background-image: url('images/DA.jpg');"></div>
+      <h3>CEDAR</h3>
+      <p class="spot-short">A government-managed eco-park with forests and waterfalls.</p>
+    </div>
+  </div>
+
+  <p class="explore-footer">Discover Bukidnon one destination at a time and let nature guide your journey.</p>
+</section>
+
+<!-- ================= MODALS ================== -->
+
+<div id="bugwak" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('bugwak')">&times;</span>
+    <h2>Bugwak Falls</h2>
+    <p><strong>Definition:</strong>Bugwak Falls is a refreshing natural waterfall known for its cold, crystal-clear water and serene environment. It is a developing tourist attraction located in Barangay Bugwak, close to the Bugwak Spring Resort, making it a peaceful nature escape in Southern Bukidnon.</p>
+    <p><strong>Features:</strong> The falls offer clean spring-fed water, a calm natural atmosphere, and a simple, untouched environment ideal for relaxation. The surrounding forest adds beauty and provides shade, making the area perfect for light trekking and quiet nature visits.</p>
+    <p><strong>How to Get There:</strong> To reach Bugwak Falls, travelers first head to the municipality of Dangcagan—accessible by buses from Cagayan de Oro, Davao, or Malaybalay. From the town proper, a habal-habal can be hired to Barangay Bugwak. The ride covers around nine kilometers, and a short walk from the drop-off point leads directly to the falls.</p>
+  </div>
+</div>
+
+<div id="sabangan" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('sabangan')">&times;</span>
+    <h2>Sabangan River</h2>
+    <p><strong>Definition:</strong> Sabangan River is a clear, cool-water river that flows through a forested part of Malaybalay City. It is known for its campsite and eco-tourism area, offering a peaceful setting surrounded by greenery.</p>
+    <p><strong>Features:</strong> The river is admired for its refreshing waters perfect for swimming and relaxation. The area also offers scenic riversides, camping spaces, forest views, and a quiet environment ideal for picnics and outdoor gatherings.</p>
+    <p><strong>How to Get There:</strong> Visitors travel first to Malaybalay City through the Sayre Highway. From the city proper, a tricycle or multicab takes travelers to Barangay Can-ayan. There, a habal-habal ride continues toward the Sabangan campsite, where the river is located. The final stretch is a short ride through forested terrain.</p>
+  </div>
+</div>
+
+<div id="twinfalls" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('twinfalls')">&times;</span>
+    <h2>Maramag Twin Falls</h2>
+    <p><strong>Definition:</strong> Maramag Twin Falls is a pair of natural waterfalls cascading down rock formations within a lush and quiet environment. It is one of Maramag’s scenic gems, appreciated for its natural beauty and calming atmosphere.</p>
+    <p><strong>Features:</strong> The falls stand about thirteen meters high and feature rugged boulders, lush vegetation, and a natural pool at the base. Although visually captivating, swimming may be limited due to strong water currents.</p>
+    <p><strong>How to Get There:</strong> Reaching the falls begins with traveling from Malaybalay to Maramag along the Sayre Highway. Upon arrival in Maramag, visitors can take a tricycle or habal-habal to the site, which is located off the main roads and may require a short walk to access.</p>
+  </div>
+</div>
+
+<div id="bluewater" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('bluewater')">&times;</span>
+    <h2>Blue Water Cave</h2>
+    <p><strong>Definition:</strong> Blue Water Cave is a striking natural cave formed beside the Pulangi River, known for its deep, blue-hued pool that seems to emerge from within the cavern. It is a mix of adventure and natural beauty.</p>
+    <p><strong>Features:</strong> The cave features bright blue water, marble-like rock walls, bouldering areas, and sections requiring rope-assisted movement. It is an ideal destination for hikers, trekkers, and adventure enthusiasts.</p>
+    <p><strong>How to Get There:</strong> Visitors travel from Malaybalay toward the towns of Quezon or Maramag. They get off near Pulangi Bridge and proceed to the Kiokong Eco-Tourism kiosk for registration and orientation. From there, a narrow trail leads downward toward the cave, involving a combination of trekking and rock scrambling.</p>
+  </div>
+</div>
+
+<div id="pulangi" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('pulangi')">&times;</span>
+    <h2>Pulangi River</h2>
+    <p><strong>Definition:</strong> The Pulangi River is the longest and most important river in Bukidnon, forming part of Mindanao’s major river systems. It supports ecosystems, Indigenous communities, and hydropower operations.</p>
+    <p><strong>Features:</strong> The river is known for its scenic views, wide water flow, and adventure opportunities such as tubing, kayaking, and rappelling. Its waters are clean and powerful, surrounded by lush riverbanks and natural rock formations.</p>
+    <p><strong>How to Get There:</strong> Travelers head south from Malaybalay to Quezon or Maramag, commonly accessing the river through the Kiokong Eco-Tourism area. After reaching Pulangi Bridge, registration is required before trekking down to the riverside.</p>
+  </div>
+</div>
+
+<div id="balisbisan" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('balisbisan')">&times;</span>
+    <h2>Balisbisan Falls</h2>
+    <p><strong>Definition:</strong> Balisbisan Falls, also known as Curtain Falls, is a unique attraction where water cascades down a long, vertical canyon wall resembling a curtain of fine streams.</p>
+    <p><strong>Features:</strong> The falls showcase a 100-meter stretch of rock wall with gently flowing water, creating a dramatic natural backdrop. The area is remote, involving river trekking and steep descent trails, making it ideal for adventure seekers.</p>
+    <p><strong>How to Get There:</strong> Travelers take a bus from Malaybalay to Impasug-ong and get off at Crossing Patulangan. A habal-habal ride leads to Sitio Kibangan, where a trail begins. The descent to the Atugan River and walk along the riverbank eventually leads to the falls.</p>
+  </div>
+</div>
+
+<div id="chinchona" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('chinchona')">&times;</span>
+    <h2>Chinchona Falls</h2>
+    <p><strong>Definition:</strong> Chinchona Falls is a serene spring-fed waterfall in the highlands of Manolo Fortich. The area is surrounded by forest, giving it a peaceful and refreshing atmosphere.</p>
+    <p><strong>Features:</strong> The falls offer clear water, a leafy canopy, cool air, and a relaxing location suitable for photos and simple nature trips. The environment feels untouched and quiet, adding to its charm.</p>
+    <p><strong>How to Get There:</strong> Visitors travel to Manolo Fortich via routes from Cagayan de Oro, Malaybalay, or Davao. From the town proper, a habal-habal ride leads toward Brgy. Lindaban. A short trek from the drop-off point brings travelers to the waterfall.</p>
+  </div>
+</div>
+
+<div id="manupali" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('manupali')">&times;</span>
+    <h2>Manupali River</h2>
+    <p><strong>Definition:</strong> Manupali River is a cold, clean river flowing between mountain ranges, recognized for its clear waters, scenic views of Mt. Kitanglad, and beautiful boulder-filled riverbanks.</p>
+    <p><strong>Features:</strong> The river provides natural pools, gentle rapids, clear waters, and picturesque landscapes perfect for swimming, picnics, and photography. Its surroundings are peaceful and surrounded by vegetation.</p>
+    <p><strong>How to Get There:</strong> Visitors first travel to Lantapan via jeepney or van from Malaybalay or Valencia. From the town proper, a habal-habal takes them to the chosen riverside access point. Reaching the river typically requires a short walk.</p>
+  </div>
+</div>
+
+<div id="masiklapan" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('masiklapan')">&times;</span>
+    <h2>Masiklapan River</h2>
+    <p><strong>Definition:</strong> Masiklapan is a remote natural area in San Fernando known for its pristine river, rock formations, and hidden waterfalls. It retains an untouched, raw beauty.</p>
+    <p><strong>Features:</strong> The area features cool, clear waters, layered rocks, forest trails, and scenic riverbanks. It is uncommercialized, making it ideal for those who prefer peaceful, nature-centered adventures.</p>
+    <p><strong>How to Get There:</strong> Travelers reach San Fernando through routes from Valencia or Malaybalay. From the town proper, a habal-habal ride leads into the Masiklapan area. A short trek is required to reach the river and waterfalls.</p>
+  </div>
+</div>
+
+<div id="cedar" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('cedar')">&times;</span>
+    <h2>CEDAR</h2>
+    <p><strong>Definition:</strong> CEDAR (Center for Ecological Development and Recreation) in Impasugong, Bukidnon is a government-managed eco-park and reforestation area designed to protect local forests while providing a natural recreation space for visitors.</p>
+    <p><strong>Features:</strong> The eco-park offers a cool climate, scenic nature trails, and three waterfalls—Gantungan, Natigbasan, and Dila—each offering unique views and refreshing water perfect for trekking adventures.</p>
+    <p><strong>How to Get There:</strong> CEDAR is located directly along the Sayre Highway in Impasugong, making it very accessible. From Malaybalay City, travelers can ride a northbound bus or jeepney going to Impasugong or Cagayan de Oro and ask the driver to stop at CEDAR.</p>
+  </div>
+</div>
+
+<script>
+function openModal(id){
+  const m = document.getElementById(id);
+  if(m){
+    // set display with important priority so it overrides stylesheet !important
+    m.style.setProperty('display','flex','important');
+  }
+}
+function closeModal(id){
+  const m = document.getElementById(id);
+  if(m){
+    m.style.setProperty('display','none','important');
+  }
+}
+// close when clicking outside modal
+window.onclick = function(e){
+  document.querySelectorAll('.modal').forEach(modal => {
+    if(e.target === modal) modal.style.display = 'none';
+  });
+}
+</script>
+
+<footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-left">
+      <h3>BUKIDKNOWN</h3>
+      <p>Showcasing Bukidnon’s beauty, culture, and people to help the province gain more recognition and appreciation.</p>
+    </div>
+  </div>
+  <div class="footer-bottom"><p>&copy; 2025 BUKIDKNOWN. All rights reserved.</p></div>
+</footer>
+
+</body>
+</html>
